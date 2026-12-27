@@ -48,9 +48,9 @@ I build SAP applications on **SAP BTP end to end**: CDS data models and OData V4
 
 ## Certifications
 
-| Certification | Issuer | Status |
-| --- | --- | --- |
-| SAP Certified – Backend Developer – SAP Cloud Application Programming Model (C_CPE_14) | 
+| Certification | Issuer | 
+| --- | --- |
+| SAP Certified – Backend Developer – SAP Cloud Application Programming Model (C_CPE_14) | SAP |
 | SAP Certified – SAP Fiori Application Developer (C_FIORDEV_22) | SAP | 
 | Professional Scrum Master II (PSM II) | Scrum.org | 
 | Professional Scrum Master I (PSM I) | Scrum.org | 
